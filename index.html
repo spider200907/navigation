@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>极简导航 - 上网从这里开始</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 顶栏 -->
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">
+                <span class="logo-icon">🧭</span>
+                <span class="logo-text">极简导航</span>
+            </div>
+            <div class="header-right">
+                <span id="clock" class="clock">--</span>
+                <span class="weather" id="weather">☀️ 晴 28°C</span>
+                <button id="themeToggle" class="theme-btn" title="切换深色/浅色模式">🌓</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 搜索区 -->
+    <section class="search-section">
+        <div class="search-box">
+            <div class="search-tabs">
+                <button class="search-tab active" data-engine="baidu">百度</button>
+                <button class="search-tab" data-engine="google">Google</button>
+                <button class="search-tab" data-engine="bing">必应</button>
+                <button class="search-tab" data-engine="douyin">抖音</button>
+                <button class="search-tab" data-engine="bilibili">B站</button>
+            </div>
+            <div class="search-input-wrap">
+                <input type="text" id="searchInput" class="search-input" placeholder="搜索你想要的..." autofocus>
+                <button id="searchBtn" class="search-btn">🔍 搜索</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 导航主体 -->
+    <main class="main">
+        <div class="container">
+
+            <!-- 常用推荐 -->
+            <section class="nav-section">
+                <h2 class="section-title">
+                    <span class="section-icon">⭐</span> 常用推荐
+                </h2>
+                <div class="link-grid">
+                    <a href="https://www.baidu.com" target="_blank" class="link-card">
+                        <span class="link-icon">🔍</span>
+                        <span class="link-name">百度</span>
+                    </a>
+                    <a href="https://www.zhihu.com" target="_blank" class="link-card">
+                        <span class="link-icon">💡</span>
+                        <span class="link-name">知乎</span>
+                    </a>
+                    <a href="https://www.bilibili.com" target="_blank" class="link-card">
+                        <span class="link-icon">📺</span>
+                        <span class="link-name">哔哩哔哩</span>
+                    </a>
+                    <a href="https://weibo.com" target="_blank" class="link-card">
+                        <span class="link-icon">📢</span>
+                        <span class="link-name">微博</span>
+                    </a>
+                    <a href="https://www.douyin.com" target="_blank" class="link-card">
+                        <span class="link-icon">🎵</span>
+                        <span class="link-name">抖音</span>
+                    </a>
+                    <a href="https://www.xiaohongshu.com" target="_blank" class="link-card">
+                        <span class="link-icon">📕</span>
+                        <span class="link-name">小红书</span>
+                    </a>
+                    <a href="https://github.com" target="_blank" class="link-card">
+                        <span class="link-icon">🐙</span>
+                        <span class="link-name">GitHub</span>
+                    </a>
+                    <a href="https://mail.qq.com" target="_blank" class="link-card">
+                        <span class="link-icon">📧</span>
+                        <span class="link-name">QQ邮箱</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 新闻资讯 -->
+            <section class="nav-section">
+                <h2 class="section-title">
+                    <span class="section-icon">📰</span> 新闻资讯
+                </h2>
+                <div class="link-grid">
+                    <a href="https://www.toutiao.com" target="_blank" class="link-card">
+                        <span class="link-icon">🗞️</span>
+                        <span class="link-name">今日头条</span>
+                    </a>
+                    <a href="https://news.qq.com" target="_blank" class="link-card">
+                        <span class="link-icon">🐧</span>
+                        <span class="link-name">腾讯新闻</span>
+                    </a>
+                    <a href="https://news.163.com" target="_blank" class="link-card">
+                        <span class="link-icon">📋</span>
+                        <span class="link-name">网易新闻</span>
+                    </a>
+                    <a href="https://news.sina.com.cn" target="_blank" class="link-card">
+                        <span class="link-icon">🌐</span>
+                        <span class="link-name">新浪新闻</span>
+                    </a>
+                    <a href="https://www.thepaper.cn" target="_blank" class="link-card">
+                        <span class="link-icon">📝</span>
+                        <span class="link-name">澎湃新闻</span>
+                    </a>
+                    <a href="https://www.huxiu.com" target="_blank" class="link-card">
+                        <span class="link-icon">🐯</span>
+                        <span class="link-name">虎嗅</span>
+                    </a>
+                    <a href="https://36kr.com" target="_blank" class="link-card">
+                        <span class="link-icon">💼</span>
+                        <span class="link-name">36氪</span>
+                    </a>
+                    <a href="https://www.guancha.cn" target="_blank" class="link-card">
+                        <span class="link-icon">👁️</span>
+                        <span class="link-name">观察者网</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 视频娱乐 -->
+            <section class="nav-section">
+                <h2 class="section-title">
+                    <span class="section-icon">🎬</span> 视频娱乐
+                </h2>
+                <div class="link-grid">
+                    <a href="https://www.bilibili.com" target="_blank" class="link-card">
+                        <span class="link-icon">📺</span>
+                        <span class="link-name">哔哩哔哩</span>
+                    </a>
+                    <a href="https://www.iqiyi.com" target="_blank" class="link-card">
+                        <span class="link-icon">🥝</span>
+                        <span class="link-name">爱奇艺</span>
+                    </a>
+                    <a href="https://www.youku.com" target="_blank" class="link-card">
+                        <span class="link-icon">▶️</span>
+                        <span class="link-name">优酷</span>
+                    </a>
+                    <a href="https://v.qq.com" target="_blank" class="link-card">
+                        <span class="link-icon">🎯</span>
+                        <span class="link-name">腾讯视频</span>
+                    </a>
+                    <a href="https://www.douyin.com" target="_blank" class="link-card">
+                        <span class="link-icon">🎵</span>
+                        <span class="link-name">抖音</span>
+                    </a>
+                    <a href="https://www.douban.com/movie" target="_blank" class="link-card">
+                        <span class="link-icon">🎥</span>
+                        <span class="link-name">豆瓣电影</span>
+                    </a>
+                    <a href="https://www.mgtv.com" target="_blank" class="link-card">
+                        <span class="link-icon">🥭</span>
+                        <span class="link-name">芒果TV</span>
+                    </a>
+                    <a href="https://live.bilibili.com" target="_blank" class="link-card">
+                        <span class="link-icon">🔴</span>
+                        <span class="link-name">B站直播</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 购物消费 -->
+            <section class="nav-section">
+                <h2 class="section-title">
+                    <span class="section-icon">🛒</span> 购物消费
+                </h2>
+                <div class="link-grid">
+                    <a href="https://www.taobao.com" target="_blank" class="link-card">
+                        <span class="link-icon">🛍️</span>
+                        <span class="link-name">淘宝</span>
+                    </a>
+                    <a href="https://www.jd.com" target="_blank" class="link-card">
+                        <span class="link-icon">🐶</span>
+                        <span class="link-name">京东</span>
+                    </a>
+                    <a href="https://www.pinduoduo.com" target="_blank" class="link-card">
+                        <span class="link-icon">💰</span>
+                        <span class="link-name">拼多多</span>
+                    </a>
+                    <a href="https://www.suning.com" target="_blank" class="link-card">
+                        <span class="link-icon">🦁</span>
+                        <span class="link-name">苏宁易购</span>
+                    </a>
+                    <a href="https://www.smzdm.com" target="_blank" class="link-card">
+                        <span class="link-icon">💎</span>
+                        <span class="link-name">什么值得买</span>
+                    </a>
+                    <a href="https://www.vip.com" target="_blank" class="link-card">
+                        <span class="link-icon">👑</span>
+                        <span class="link-name">唯品会</span>
+                    </a>
+                    <a href="https://www.tmall.com" target="_blank" class="link-card">
+                        <span class="link-icon">🐱</span>
+                        <span class="link-name">天猫</span>
+                    </a>
+                    <a href="https://www.1688.com" target="_blank" class="link-card">
+                        <span class="link-icon">📦</span>
+                        <span class="link-name">1688</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 社交社区 -->
+            <section class="nav-section">
+                <h2 class="section-title">
+                    <span class="section-icon">💬</span> 社交社区
+                </h2>
+                <div class="link-grid">
+                    <a href="https://wx.qq.com" target="_blank" class="link-card">
+                        <span class="link-icon">💚</span>
+                        <span class="link-name">微信网页版</span>
+                    </a>
+                    <a href="https://weibo.com" target="_blank" class="link-card">
+                        <span class="link-icon">📢</span>
+                        <span class="link-name">微博</span>
+                    </a>
+                    <a href="https://www.zhihu.com" target="_blank" class="link-card">
+                        <span class="link-icon">💡</span>
+                        <span class="link-name">知乎</span>
+                    </a>
+                    <a href="https://www.douban.com" target="_blank" class="link-card">
+                        <span class="link-icon">📚</span>
+                        <span class="link-name">豆瓣</span>
+                    </a>
+                    <a href="https://tieba.baidu.com" target="_blank" class="link-card">
+                        <span class="link-icon">💬</span>
+                        <span class="link-name">百度贴吧</span>
+                    </a>
+                    <a href="https://www.xiaohongshu.com" target="_blank" class="link-card">
+                        <span class="link-icon">📕</span>
+                        <span class="link-name">小红书</span>
+                    </a>
+                    <a href="https://www.douyin.com" target="_blank" class="link-card">
+                        <span class="link-icon">🎵</span>
+                        <span class="link-name">抖音</span>
+                    </a>
+                    <a href="https://www.jike.city" target="_blank" class="link-card">
+                        <span class="link-icon">⚡</span>
+                        <span class="link-name">即刻</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 学习教育 -->
+            <section class="nav-section">
+                <h2 class="section-title">
+                    <span class="section-icon">📖</span> 学习教育
+                </h2>
+                <div class="link-grid">
+                    <a href="https://www.csdn.net" target="_blank" class="link-card">
+                        <span class="link-icon">💻</span>
+                        <span class="link-name">CSDN</span>
+                    </a>
+                    <a href="https://juejin.cn" target="_blank" class="link-card">
+                        <span class="link-icon">⛏️</span>
+                        <span class="link-name">掘金</span>
+                    </a>
+                    <a href="https://github.com" target="_blank" class="link-card">
+                        <span class="link-icon">🐙</span>
+                        <span class="link-name">GitHub</span>
+                    </a>
+                    <a href="https://www.icourse163.org" target="_blank" class="link-card">
+                        <span class="link-icon">🎓</span>
+                        <span class="link-name">中国大学MOOC</span>
+                    </a>
+                    <a href="https://www.bilibili.com/v/knowledge" target="_blank" class="link-card">
+                        <span class="link-icon">📚</span>
+                        <span class="link-name">B站课堂</span>
+                    </a>
+                    <a href="https://stackoverflow.com" target="_blank" class="link-card">
+                        <span class="link-icon">📐</span>
+                        <span class="link-name">Stack Overflow</span>
+                    </a>
+                    <a href="https://www.w3school.com.cn" target="_blank" class="link-card">
+                        <span class="link-icon">🌐</span>
+                        <span class="link-name">W3School</span>
+                    </a>
+                    <a href="https://developer.mozilla.org" target="_blank" class="link-card">
+                        <span class="link-icon">🦊</span>
+                        <span class="link-name">MDN</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 实用工具 -->
+            <section class="nav-section">
+                <h2 class="section-title">
+                    <span class="section-icon">🔧</span> 实用工具
+                </h2>
+                <div class="link-grid">
+                    <a href="https://fanyi.baidu.com" target="_blank" class="link-card">
+                        <span class="link-icon">🌍</span>
+                        <span class="link-name">百度翻译</span>
+                    </a>
+                    <a href="https://map.baidu.com" target="_blank" class="link-card">
+                        <span class="link-icon">🗺️</span>
+                        <span class="link-name">百度地图</span>
+                    </a>
+                    <a href="https://pan.baidu.com" target="_blank" class="link-card">
+                        <span class="link-icon">☁️</span>
+                        <span class="link-name">百度网盘</span>
+                    </a>
+                    <a href="https://www.gaoding.com" target="_blank" class="link-card">
+                        <span class="link-icon">🎨</span>
+                        <span class="link-name">稿定设计</span>
+                    </a>
+                    <a href="https://tool.lu" target="_blank" class="link-card">
+                        <span class="link-icon">🛠️</span>
+                        <span class="link-name">在线工具</span>
+                    </a>
+                    <a href="https://www.processon.com" target="_blank" class="link-card">
+                        <span class="link-icon">📊</span>
+                        <span class="link-name">ProcessOn</span>
+                    </a>
+                    <a href="https://www.jisilu.cn" target="_blank" class="link-card">
+                        <span class="link-icon">📈</span>
+                        <span class="link-name">集思录</span>
+                    </a>
+                    <a href="https://caniuse.com" target="_blank" class="link-card">
+                        <span class="link-icon">🔍</span>
+                        <span class="link-name">Can I Use</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 生活服务 -->
+            <section class="nav-section">
+                <h2 class="section-title">
+                    <span class="section-icon">🏠</span> 生活服务
+                </h2>
+                <div class="link-grid">
+                    <a href="https://www.12306.cn" target="_blank" class="link-card">
+                        <span class="link-icon">🚄</span>
+                        <span class="link-name">12306</span>
+                    </a>
+                    <a href="https://www.ctrip.com" target="_blank" class="link-card">
+                        <span class="link-icon">✈️</span>
+                        <span class="link-name">携程旅行</span>
+                    </a>
+                    <a href="https://www.dianping.com" target="_blank" class="link-card">
+                        <span class="link-icon">🍽️</span>
+                        <span class="link-name">大众点评</span>
+                    </a>
+                    <a href="https://www.meituan.com" target="_blank" class="link-card">
+                        <span class="link-icon">🛵</span>
+                        <span class="link-name">美团</span>
+                    </a>
+                    <a href="https://www.ele.me" target="_blank" class="link-card">
+                        <span class="link-icon">🍚</span>
+                        <span class="link-name">饿了么</span>
+                    </a>
+                    <a href="https://www.fliggy.com" target="_blank" class="link-card">
+                        <span class="link-icon">🐷</span>
+                        <span class="link-name">飞猪旅行</span>
+                    </a>
+                    <a href="https://www.lianjia.com" target="_blank" class="link-card">
+                        <span class="link-icon">🏡</span>
+                        <span class="link-name">链家</span>
+                    </a>
+                    <a href="https://www.95516.com" target="_blank" class="link-card">
+                        <span class="link-icon">💳</span>
+                        <span class="link-name">云闪付</span>
+                    </a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p>© 2026 极简导航 — 上网从这里开始</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
